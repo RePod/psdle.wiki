@@ -3,7 +3,7 @@ To see a list of current issues, [click here.](//github.com/RePod/psdle/issues)
 
 To save everyone time please copy and paste the template below and fill it out in your report as accurately as possible.
 
-Templates: [Issue](#issue-submission-template), [Translation](#translation-submission-template)
+Templates: [Issue](#issue-submission-template), [Translation](#translation-submission-template).
 
 ##Issue submission Template:
 ```
