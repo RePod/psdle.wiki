@@ -19,44 +19,62 @@ Templates: [Issue](#issue-submission-template), [Translation](#translation-submi
 
 ##Translation submission template:
 ```
-"en": {
-	"us": {
-		"local": "English",
-		"startup": "Waiting on page to load.",
-		"columns": {
-			"icon": "Icon",
-			"name": "Name",
-			"platform": "Platform",
-			"size": "Size",
-			"date": "Date"
+{
+    "us": {
+        "local": "English",
+        "startup": {
+			"apis": "Select which APIs you would like to use, hover for more details.<br />Certain APIs may not be disabled.",
+			"wait": "Please wait.",
+			"start": "Start"
 		},
-		"labels": {
-			"export_view": "Export View",
-			"games": "Games",
-			"avatar": "Avatars",
-			"demo": "Demos",
-			"unlock": "Unlocks",
-			"pass": "Passes",
-			"pack": "Packs",
-			"theme": "Themes",
-			"addon": "Add-ons",
-			"app": "Applications",
-			"unknown": "Unknown",
-			"page": "Page"
-		},
-		"strings": {
-			"delimiter": "Enter delimiter:",
-			"stringify_error": "Error: Browser does not have JSON.stringify.",
-			"yes": "Yes",
-			"no": "No",
-			"use_api": "Use API for in-depth scanning?",
-			"use_queue": "Enable Download Queue support? (accesses queue and activated consoles)",
-			"use_entitled_api": "Use Entitlements API? (For PS+/bundles/etc, contains purchase information)<br /><small><strong>Required for dates on Mobile site.</strong></small>",
-			"regex_search": "Search by game title",
-			"dlQueue": "Queue",
-			"dlList": "List"
-		}
-	}
+        "columns": {
+            "icon": "Icon",
+            "name": "Name",
+            "platform": "Platform",
+            "size": "Size",
+            "date": "Date"
+        },
+        "labels": {
+            "export_view": "Export View",
+            "games": "Games",
+            "avatar": "Avatars",
+            "demo": "Demos",
+            "unlock": "Unlocks",
+            "pass": "Passes",
+            "pack": "Packs",
+            "theme": "Themes",
+            "addon": "Add-ons",
+            "app": "Applications",
+            "unknown": "Unknown",
+            "page": "Page"
+        },
+        "strings": {
+            "delimiter": "Enter delimiter:",
+            "stringify_error": "Error: Browser does not have JSON.stringify.",
+            "yes": "Yes",
+            "no": "No",
+            "search": "Search by game title",
+            "dlQueue": "Queue",
+            "dlList": "List"
+        },
+		"apis": [
+			{
+				"internal_id": "api_entitle",
+				"name": "Entitlements",
+				"desc": "Cannot be disabled. Accesses purchase information used to create the download list, determine PS+ status, and other things."
+			},
+			{
+				"internal_id": "api_game",
+				"name": "Catalog",
+				"desc": "Accesses additional game information to determine proper console, fix broken images, and more."
+			},
+			{
+				"internal_id":"api_queue",
+				"name": "Download Queue",
+				"desc": "Allows adding and removing items from the download queue. Reads download queue information and the amount of activated consoles on the account."
+			}
+		]
+    }
 }
 ```
 **Note:** This template may change without notice as features are added/removed and may not reflect the current PSDLE version.
