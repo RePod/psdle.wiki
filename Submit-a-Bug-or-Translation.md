@@ -57,8 +57,8 @@ Templates: [Issue](#issue-submission-template), [Translation](#translation-submi
             "dlQueue": "Queue",
             "dlList": "List",
             "plus": "Toggle visibility of PS+ titles.",
-			"queue_all": "All",
-			"queue_to": "Download to $SYS$"
+            "queue_all": "All",
+            "queue_to": "Download to $SYS$"
         },
         "apis": [
             {
@@ -75,6 +75,12 @@ Templates: [Issue](#issue-submission-template), [Translation](#translation-submi
                 "internal_id": "api_queue",
                 "name": "Download Queue",
                 "desc": "Allows adding and removing items from the download queue. Reads download queue information and the amount of activated consoles on the account."
+            },
+            {
+                "internal_id": "api_pstv",
+                "name": "PS TV",
+                "desc": "Detect PS TV compatible titles. Only supported on \"en-us\" web store (not PSDLE language).",
+                "disabled": true
             }
         ]
     }
