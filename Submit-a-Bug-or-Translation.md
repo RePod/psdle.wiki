@@ -97,3 +97,10 @@ Templates: [Issue](#issue-submission-template), [Translation](#translation-submi
 }
 ```
 **Note:** This template may change without notice as features are added/removed and may not reflect the current PSDLE version.
+
+##Obtaining, translating, and testing the latest template:
+Get to the PSDLE startup screen and click "Inject Language" at the bottom.
+
+**To translate:** Copy and paste the result into something like [JSONLint](http://jsonlint.com/) to decompress.
+
+**To test:** Verify with [JSONLint](http://jsonlint.com/) then paste into "Inject Language" window.
