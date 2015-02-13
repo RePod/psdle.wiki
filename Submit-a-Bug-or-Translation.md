@@ -1,5 +1,6 @@
 Submit your report or translation [here.](//github.com/RePod/psdle/issues/new)    
-To see a list of current issues, [click here.](//github.com/RePod/psdle/issues)
+To see a list of current issues, [click here.](//github.com/RePod/psdle/issues)    
+[Obtaining, translating, and testing the **latest** template.](#obtaining-translating-and-testing-the-latest-template)
 
 To save everyone time please copy and paste the template below and fill it out in your report as accurately as possible.
 
