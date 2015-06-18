@@ -15,7 +15,7 @@ Opening the browser console:
 
 Using a debug command:
 ----
-- [Open the browser console.]()
+- [Open the browser console.](#opening-the-browser-console)
 - Access the text input area at the bottom of the console.
 - Type in the desired command name.
  - All of it, such as `repod.psdle.debug.findBad()`.
