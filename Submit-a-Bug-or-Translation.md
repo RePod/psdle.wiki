@@ -22,6 +22,8 @@ Templates:
 
 Please also view and read the [Gathering Debug Information](Gathering-Debug-Information) page which has a [list of common problems](Gathering-Debug-Information#common-problems-and-how-to-debug) and how to obtain information to assist in resolving the problem.
 
+----
+
 If your submission includes long instances of non-human-readable text please wrap those instances in 3 or more backticks:
 
 ABCDEFGHIJKLMNOPQRSTUVWXYZ123456780ABCDEFGHIJKLMNOPQRSTUVWXYZ123456780ABCDEFGHIJKLMNOPQRSTUVWXYZ123456780ABCDEFGHIJKLMNOPQRSTUVWXYZ123456780ABCDEFGHIJKLMNOPQRSTUVWXYZ123456780ABCDEFGHIJKLMNOPQRSTUVWXYZ123456780ABCDEFGHIJKLMNOPQRSTUVWXYZ123456780
