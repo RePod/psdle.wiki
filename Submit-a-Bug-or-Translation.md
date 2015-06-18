@@ -24,7 +24,7 @@ Please also view and read the [Gathering Debug Information](Gathering-Debug-Info
 
 ----
 
-If your submission includes long instances of non-human-readable text please wrap those instances in 3 or more backticks:
+If your submission includes long instances of non-human-readable text please wrap those instances in 3 or more backticks (located on the tilde ` ~ ` key):
 
 **Example:**
 
