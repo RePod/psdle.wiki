@@ -11,16 +11,16 @@ Templates:
 ##Issue submission Template:
 ```
 **Browser:** (Firefox 34/Chrome #/etc.)    
-**Method:** (Userscript/Bookmarklet/Direct)    
+**Method:** (Userscript/Bookmarklet/Direct/Extension)    
 **Online store version and language:** (Desktop/mobile) (en-us/de-de/etc)    
-**Userscript version:** x.xxx    
+**Userscript version:** x.xxx (if applicable)    
 **Monkey variant:** (Greasemonkey/Tampermonkey/etc.)    
 **Problem:** ~    
 **How to replicate:** ~    
 **Other notes:** ~    
 ```
 
-Please also view and read the [Gathering Debug Information](Gathering-Debug-Information) page which has a [list of common problems](Gathering-Debug-Information#common-problems-and-how-to-debug) and how to obtain information to assist in resolving the problem.
+Please also view and read the [[Gathering Debug Information]] page and [[Common Problems and Solutions]] and how to obtain information to assist in resolving the problem.
 
 ----
 
