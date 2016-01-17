@@ -1,5 +1,5 @@
-To submit a bug, please read the [[Submit a Bug or Translation]] page.    
-An accurately filled out submission template speeds up the process.
+**To submit a bug, please read the [[Submit a Bug or Translation]] page.**    
+**An accurately filled out submission template speeds up the process.**
 
 - Certain download queue buttons are disabled.
  - Ensure "Download Queue" is enabled during startup (default).
