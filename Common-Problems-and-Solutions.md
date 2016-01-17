@@ -1,3 +1,6 @@
+To submit a bug, please read the [[Submit a Bug or Translation]] page.    
+An accurately filled out submission template speeds up the process.
+
 - Certain download queue buttons are disabled.
  - Ensure "Download Queue" is enabled during startup (default).
  - Log out and back into the store. If it persists, de- and reactivate the affected consoles on the account.
@@ -5,9 +8,7 @@
 
 Technical problems (actual bugs)
 ----
-If you have any of the following issues, follow their steps and submit a bug report.    
-To submit a bug, please read the [[Submit a Bug or Translation]] page.
-An accurately filled out submission template speeds up the process.
+If you have any of the following issues, follow their steps and submit a bug report.
 
 - PSDLE doesn't start at all!
  - Check the bottom left corner?
