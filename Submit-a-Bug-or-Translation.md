@@ -15,6 +15,7 @@ Templates:
 **Online store version and language:** (Desktop/mobile) (en-us/de-de/etc)    
 **Userscript version:** x.xxx (if applicable)    
 **Monkey variant:** (Greasemonkey/Tampermonkey/etc.)    
+**Is Catalog enabled:** (Yes, by default/No)   
 **Problem:** ~    
 **How to replicate:** ~    
 **Other notes:** ~    
