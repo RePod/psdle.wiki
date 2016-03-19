@@ -6,7 +6,7 @@ It does great and crazy things to enhance the download list by providing a singl
 
 **Why JavaScript?**
  - Portable
-   - Anything *access the store* and execute JavaScript will most likely be able to run PSDLE.
+   - Anything that can *access the store* and execute JavaScript will most likely be able to run PSDLE.
  - Scalable
    - The Userscript (Greasemonkey/etc) and [Chrome extension](https://chrome.google.com/webstore/detail/psdle/jdjhhapoddhnimgdemnpbfagndcnmhii) use the exact same base code.
  - Web-oriented
