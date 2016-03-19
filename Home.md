@@ -1,8 +1,5 @@
-**See the list of available pages to the right.**
-
-PSDLE is a JavaScript... something.
-
-It does great and crazy things to enhance the download list by providing a single list with powerful options to get desired results.
+PSDLE is a JavaScript... something.    
+It does a lot of great things to enhance the download list.
 
 **Why JavaScript?**
  - Portable
