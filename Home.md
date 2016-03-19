@@ -1,1 +1,1 @@
-Maybe I'll do something with this, such as documenting functions/APIs?
+See the list of available pages to the right.
