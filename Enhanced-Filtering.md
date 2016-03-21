@@ -53,6 +53,6 @@ Now that we have them all grouped into a single unit, if we want to *hide* all t
  - `/(SWORDART2USEU100|B0+754)$/d`
 
 From this point, one can combine multiple different expressions to finely tune the results they get.    
-What is displayed on the table is the same that is given when using ***Export View***!
+What is displayed on the table is the same that is given when using ***Export View***.
 
 For more information on JavaScript regex, [click here](//developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
