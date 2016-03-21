@@ -1,6 +1,8 @@
 ###Sorting
 The displayed table can be sorted by name, date, or size either ascending or descending.
 
+Simply click the desired column's header to select it, and click it again to invert it.
+
 ###Systems
 Systems will always be available to filter, and selectively hide or show each individual system.
 
