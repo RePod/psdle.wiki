@@ -6,7 +6,7 @@ Have you read the *[[Enhanced Filtering]]* page to fully utilize PSDLE's filteri
 **Why JavaScript?**
  - Portable
    - Anything that can *access the store* and execute JavaScript will most likely be able to run PSDLE.
-   - Theoretically the consoles themselves too, if they could access the store from the browser.
+   - Theoretically the consoles themselves too, if they could access the store from their respective browsers.
  - Scalable
    - The Userscript (Greasemonkey/etc) and [Chrome extension](https://chrome.google.com/webstore/detail/psdle/jdjhhapoddhnimgdemnpbfagndcnmhii) use the exact same code.
  - Web-oriented
