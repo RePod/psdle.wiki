@@ -9,7 +9,7 @@ Systems will always be available to filter, and selectively hide or show each in
 If Catalog is enabled (see below), it can potentially add new systems to the list.
 
 ###Catalog
-Enabling Catalog during startup will fetch additional information about each download list entry to determine their true system and categories.
+Enabling Catalog during startup will fetch additional information about each download list entry to determine their true system, categories, and other unique information.
 
 Notably, PS1 classics will be marked as PS1 games instead of PSP.    
 PS2 classics for PS3 or PS4 will be marked as PS2 games instead of PS3 or PS4.
