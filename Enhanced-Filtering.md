@@ -19,6 +19,7 @@ For instance between games, add-ons, themes, or avatars.
 
 ###Searching
 The search box is the most powerful component to filter with as it can target several scopes (names, IDs, etc.) and apply [Regular Expressions](//wikipedia.org/wiki/Regular_expression) (regex) to them.
+Additional search scopes may be available when using Catalog.
 
 Non-regex searching is as one would expect, so below are ways to utilize regex to enhance your filtering.    
 
