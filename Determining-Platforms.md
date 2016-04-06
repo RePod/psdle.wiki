@@ -20,6 +20,6 @@ Vita:
 The 28th bit is on, therefore this game is intended for Vita.
 ````
 
-Therefore, `Unit13 & mask` checks if the 31st bit is on (not 0) to determine if it's intended for the PSP which in this case it is (according to Unit 13's `platformIds`).
+`Unit13 & mask` checks if the 31st bit is on (not 0) to determine if it's intended for the PSP which in this case it is (according to Unit 13's `platformIds`).
 
-Unfortunately, as for *Unit 13* and possibly others, this may lead to false positives. *Unit 13* is not a PSP game, only a Vita game. To resolve this, the Catalog must be used as it has actual information used by the store when presenting it normally.
+*However*, as for *Unit 13* and possibly others, this may lead to false positives. *Unit 13* is not a PSP game, only a Vita game. To resolve this, the Catalog must be used as it has actual information used by the store when presenting it normally.
