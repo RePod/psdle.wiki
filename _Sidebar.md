@@ -9,7 +9,7 @@
 [[Debugging PSDLE]]    
 [[Gathering Debug Information]]
 
-**Development Info/Notes**    
+**Development Info and Notes**    
 [[Determining Platforms]]    
 [[Download Queue]]    
 *Generating the list...*
