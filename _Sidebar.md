@@ -5,11 +5,9 @@
 [[Submit a Bug or Translation]]    
 [[Translating]]
 
-**Debugging**    
-[[Debugging PSDLE]]    
-[[Gathering Debug Information]]
-
 **Development Info and Notes**    
 [[Determining Platforms]]    
 [[Download Queue]]    
+[[Debugging PSDLE]]    
+[[Gathering Debug Information]]    
 *Generating the list...*
