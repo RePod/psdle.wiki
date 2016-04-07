@@ -20,8 +20,7 @@ Logs various useful information, including the entire entitlement data (with cer
 ### Inject Entitlement
 >repod.psdle.debug.injectEntitlement(entitlement)
 
-Accepts or prompts for a JSON (string or pre-existing object) object then caches it for list generation.    
-When list generation starts, the user's original and injected entitlements are combined before processing.    
+Accepts or prompts for a JSON (string or pre-existing object) object then caches it for list generation. When list generation starts, the user's original and injected entitlements are combined before processing.    
 Useful for injecting sample data (exported from the function above) to mimic scenarios.
 
 Returns amount of injected entitlements.
