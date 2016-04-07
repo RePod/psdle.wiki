@@ -5,9 +5,9 @@
 [[Submit a Bug or Translation]]    
 [[Translating]]
 
+**Debugging**
 [[Debugging PSDLE]]    
 [[Gathering Debug Information]]
 
-    
-**Dev info**    
+**Development Information**    
 [[Determining Platforms]]
