@@ -3,16 +3,15 @@
 
 ----
 
-**Most of this information is based on the PS3 and Vita queues and may not accurately reflect PS4.**    
-PSDLE uses three (and another) URLs to interface with the Download Queue, one of which is unique to the PS4.    
-They can be seen in `repod.psdle.config.dlQueue`, and are as follows:
+**Most of this information is based on the PS3/Vita queues and may not accurately reflect PS4.**    
+PSDLE uses three (and another) URLs to interface with the Download Queue, one of which is unique to the PS4. They can be seen in `repod.psdle.config.dlQueue`, and are as follows:
 
 | Local Key | Usage |
 | --- | --- |
 | base | URL to write to PS3 or Vita. |
 | ps4 | URL to write PS4 to. |
 | status | URL to read all queues or to remove items. |
-| status2 | Currently unused and undocumented. |
+| status2 | Currently unused (by PSDLE) and undocumented. |
 
 Reading from the Download Queue
 ----
