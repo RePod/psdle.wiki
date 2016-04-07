@@ -18,6 +18,7 @@ If you have any of the following issues, follow their steps and submit a bug rep
  - Submit a bug report containing your startup options and reproducible steps.
  - Be prepared to include extra game info to assist in fixing it.
 - The reported number of items shown is not equal to the reported number of total items.
+ - Try changing the search scope (drop-down box next to search input).
  - `repod.psdle.debug.difference(true)` will force those items to be displayed.
  - `repod.psdle.debug.findBad()` will attempt to detect these entries manually and a return a list of numbers (which is important).
 - An item has the wrong information. (PS+, platform, date, name, etc.)
