@@ -10,4 +10,5 @@
 [[Gathering Debug Information]]
 
 **Development Information**    
-[[Determining Platforms]]
+[[Determining Platforms]]    
+*Generating the list...*
