@@ -11,4 +11,5 @@
 
 **Development Information**    
 [[Determining Platforms]]    
+[[Download Queue]]    
 *Generating the list...*
