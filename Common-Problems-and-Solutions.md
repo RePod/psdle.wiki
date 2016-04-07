@@ -1,10 +1,12 @@
 **To submit a bug, please read the [[Submit a Bug or Translation]] page.**    
 **An accurately filled out submission template speeds up the process.**
 
-- Certain download queue buttons are disabled.
+- Certain download queue buttons are disabled or not visible.
  - Ensure "Download Queue" is enabled during startup (default).
  - Log out and back into the store. If it persists, de- and reactivate the affected consoles on the account.
  - If deactivating is impossible, submit a bug report.
+- Other generic download queue problems.
+ - Try refreshing the page and running PSDLE again.
 
 Technical problems (actual bugs)
 ----
