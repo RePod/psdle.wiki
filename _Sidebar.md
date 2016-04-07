@@ -6,8 +6,8 @@
 [[Translating]]
 
 **Development Info and Notes**    
+[[Debugging PSDLE]]    
+[[Gathering Debug Information]]     
 [[Determining Platforms]]    
 [[Download Queue]]    
-[[Debugging PSDLE]]    
-[[Gathering Debug Information]]    
 *Generating the list...*
