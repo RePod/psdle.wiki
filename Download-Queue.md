@@ -9,7 +9,7 @@ PSDLE uses three (and another) URLs to interface with the Download Queue, one of
 | Local Key | Usage |
 | --- | --- |
 | base | URL to write to PS3 or Vita. |
-| ps4 | URL to write PS4 to. |
+| ps4 | URL to write to PS4. |
 | status | URL to read all queues or to remove items. |
 | status2 | Currently unused (by PSDLE) and undocumented. |
 
