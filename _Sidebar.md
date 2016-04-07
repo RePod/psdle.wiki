@@ -5,7 +5,7 @@
 [[Submit a Bug or Translation]]    
 [[Translating]]
 
-**Debugging**
+**Debugging**    
 [[Debugging PSDLE]]    
 [[Gathering Debug Information]]
 
