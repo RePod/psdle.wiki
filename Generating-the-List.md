@@ -12,14 +12,14 @@ The first iteration of list generation used the store's list that had already be
 
 **This was painfully slow and limited.** But it was good enough for PSDLE to be in a proof-of-concept stage.
 
-Aside from being slow and limited, it was actually ***really*** slow. Go to the restroom slow. The store was having to generate each page used before PSDLE could read it and this could lead to desync issues if it was going *too* slow. Switch to another tab? Desync. Random computer hiccup? Desync.
+Aside from being slow and limited, it was actually ***really*** slow. Go to the restroom slow. The store was having to generate each page used before PSDLE could read it and this could lead to desync issues if it was going *too* slow. Switch to another tab? Desync. Random computer hiccup? Desync. This also obviously required PSDLE to be run *on* the download list, and nowhere else.
 
 As of April 18th 2016, this concept still works for the most part and you can try it on the original Download List page using [this version of PSDLE](https://raw.githubusercontent.com/RePod/psdle/f38865703ca4805bdd4e8ac73868e4ef15e51f5a/psdle.js).
 
 ###Age of Discovery
 After watching the store's network requests while making sure PSDLE wasn't dying, I noticed a certain network request to a URL involving "Entitlements". Not knowing what for, I looked into the request and noticed it contained a paginated (N or 100 items each) list of an accounts... entitlements. Games, videos, subscriptions.
 
-The prominent thing that stood out was how much information it provided. A lot more than the original download list. By using this new information, PS+ support was swiftly added.
+The prominent thing that stood out was how much information it provided. A lot more than the original download list. By using this new information, PS+ support was swiftly added. The main advantage of this was it was no longer required to run PSDLE on the download list page and instead literally anywhere (even technically not on the store, but that never happened).
 
 Around this time, I also stumbled upon a part of the Chihiro API which provided actual information about the content ([ffdcaf...](https://github.com/RePod/psdle/commit/ffdcaf51004303c89b565d27832a900d35bf8b0e)) and incorporated it into PSDLE's content list for categories. This usage of the Chihiro API would eventually be referred to as Catalog by PSDLE.
 
