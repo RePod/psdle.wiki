@@ -1,4 +1,4 @@
-Entitlement entries have a `platformIds` that is an integer representation of a binary number used to determine applicable platforms. It does a bitwise AND check on it using a pre-determined mask for each possible platform. 
+Entitlement entries have a `platformIds` that is an integer representation of a binary number used to determine applicable platforms. It does a bitwise AND check on it using a pre-determined mask for each possible platform. The store provides an array of masks for intended devices.
 
 | Item | [platformIds](# "Integer") | Binary ([mask](# "Used in bit check") if console) | Bits |
 | :--: | ----------- | ---- | :----: |
