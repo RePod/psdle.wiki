@@ -1,4 +1,4 @@
-The single most useful thing to come to PSDLE that isn't actually PSDLE... Or the Chrome extension...
+The single most useful thing to come to PSDLE that isn't actually PSDLE... Or the Chrome extension.
 
 PSDLE offers several versions across two websites: the [main site](//repod.github.io/psdle/) and the [Chrome webstore](https://chrome.google.com/webstore/detail/psdle/jdjhhapoddhnimgdemnpbfagndcnmhii).
 
