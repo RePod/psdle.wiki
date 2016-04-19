@@ -29,7 +29,7 @@ Caveats
 ----
 Problematic design choices that could not be helped.
 
-###**The PS+ toggle button**, \ a 3 state slider (hide/both/show).
+###**The PS+ toggle button**, a 3 state slider (hide/both/show).
 
 Had to leverage a user's knowledge of Web x.0 inputs with how sliders can have multiple states that indicate different things. I did this in two ways: relocating the "handle" and changing its color to reflect the status.
 
