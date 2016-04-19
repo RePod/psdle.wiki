@@ -11,4 +11,5 @@
 [[Generating the List]]    
 [[Determining Platforms]]    
 [[Download Queue]]    
-[[User Experience]]
+[[User Experience]]    
+[[Deployment]]    
