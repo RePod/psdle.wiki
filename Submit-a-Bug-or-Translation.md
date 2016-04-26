@@ -1,4 +1,4 @@
-Submit your report or translation [here.](//github.com/RePod/psdle/issues/new)    
+Submit your report or translation [here.](//github.com/RePod/psdle/issues/new) You will need an account.    
 To see a list of current issues, [click here.](//github.com/RePod/psdle/issues)    
 [Obtaining, translating, and testing the **latest** language template.](Translating#obtaining-translating-and-testing-the-latest-template)
 
@@ -15,7 +15,7 @@ Templates:
 **Online store version and language:** (Desktop/mobile) (en-us/de-de/etc)    
 **Userscript version:** x.xxx (if applicable)    
 **Monkey variant:** (Greasemonkey/Tampermonkey/etc.)    
-**Is Catalog enabled:** (Yes, by default/No)   
+**Is Catalog enabled:** (No, by default/Yes)   
 **Problem:** ~    
 **How to replicate:** ~    
 **Other notes:** ~    
