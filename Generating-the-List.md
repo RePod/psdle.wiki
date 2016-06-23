@@ -1,7 +1,6 @@
 The core functionality of PSDLE, the bread and butter, revolves around its ability to create the list of content and manipulate it to create the final result.
 
 The way PSDLE has done this has evolved over time and will all be explained.    
-This is more editorial style, as it feels more natural that way instead of tip toeing around "I" and such.    
 There will also be two major parts to this, the evolution and then the actual current implementation.
 
 PSDLE's Evolution
