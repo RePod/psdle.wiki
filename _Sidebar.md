@@ -12,4 +12,5 @@
 [[Determining Platforms]]    
 [[Download Queue]]    
 [[User Experience]]    
+[[Implemented but Unavailable Features]]
 [[Deployment]]    
