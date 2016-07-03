@@ -8,6 +8,10 @@ Templates:
 - [Issue](#issue-submission-template)
 - [Translation](Translating#translation-submission-template).
 
+Translations are generously provided by users, but are only current up to their inclusion date.
+
+When a line is removed from the English base, it is reflected on the rest of the translations. When a new line is added to the English base, the rest of the translations are not maintained. In these instances, the untranslated lines will appear as English.
+
 ##Issue submission Template:
 ```
 **Browser:** (Firefox 34/Chrome #/etc.)    
