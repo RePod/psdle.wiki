@@ -54,5 +54,6 @@ When the time comes for PSDLE to generate the displayed list, it uses the workin
 ----
 
 Further reading:
+ - [[Enhanced Accuracy]] (liberties PSDLE takes to *enhance accuracy* (not features!))
  - [[Download Queue]] (how PSDLE queues items)
  - [[Determining Platforms]] (using Entitlement data)
