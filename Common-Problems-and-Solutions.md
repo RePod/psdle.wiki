@@ -1,6 +1,9 @@
 **To submit a bug, please read the [[Submit a Bug or Translation]] page.**    
 **An accurately filled out submission template speeds up the process.**
 
+- The list's item count is (significantly) less than the original download list.
+ - Most likely a caching issue, try logging out and back into the store.
+ - PSDLE is a little [[too accurate.|Enhanced-Accuracy#the-generated-list-has-considerably-less-items-than-the-original-download-list]]
 - Certain download queue buttons are disabled or not visible.
  - Ensure "Download Queue" is enabled during startup (default).
  - Log out and back into the store. If it persists, de- and reactivate the affected consoles on the account.
