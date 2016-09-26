@@ -131,7 +131,7 @@ Contains the functions to read from and write to the download queue for all supp
 
 For a detailed explanation see the dedicated [[Download Queue]] wiki page.
 
-**[Lines 1226-1265](https://github.com/RePod/psdle/blob/4fe6019d5c0e551ae31339a65b219050d1ee3abb/psdle.js#L1226-L1265) `table_utils`
+**[Lines 1226-1265](https://github.com/RePod/psdle/blob/4fe6019d5c0e551ae31339a65b219050d1ee3abb/psdle.js#L1226-L1265)** `table_utils`
 
 Contains various helper functions for the displayed table, including generating the rows and totals as well as a random item function.
 
