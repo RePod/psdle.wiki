@@ -1,6 +1,6 @@
-The purpose of this page is to briefly and sometimes specifically outline what each portion of PSDLE code does.
+The purpose of this page is to briefly and sometimes specifically outline what each portion of PSDLE code does. It's intended to help people audit the code themselves and get around it without being blind.
 
-This page will not cover out of the way Greasemonkey and Chrome extension additions/differences since they otherwise use the same base code.
+This page will not cover out of the way Greasemonkey and Chrome extension additions/differences since they otherwise use the same base code. This also does not account for certain liberties the "minifying"/"compression" process takes.
 
 This page is based off commit [4fe6019d5c0e551ae31339a65b219050d1ee3abb](https://github.com/RePod/psdle/blob/4fe6019d5c0e551ae31339a65b219050d1ee3abb/psdle.js) (September 18th, 2016).
 
