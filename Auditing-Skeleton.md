@@ -139,7 +139,7 @@ Contains various helper functions for the displayed table, including generating 
 
 Contains functions for the Newbox, or the window that appears when an item is clicked on the list. Additional functionality and information is provided based on options chose during startup.
 
-**[Lines 1365-1382](https://github.com/RePod/psdle/blob/4fe6019d5c0e551ae31339a65b219050d1ee3abb/psdle.js#L1365-L1382) `autocomplete`
+**[Lines 1365-1382](https://github.com/RePod/psdle/blob/4fe6019d5c0e551ae31339a65b219050d1ee3abb/psdle.js#L1365-L1382)** `autocomplete`
 
 Functions to handle processing the text search autocomplete.
 
