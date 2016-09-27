@@ -59,7 +59,11 @@ Once *Start* is clicked, `generateList()` is called. If *Generate Fake List* is 
 
 **[Lines 222-301](https://github.com/RePod/psdle/blob/4fe6019d5c0e551ae31339a65b219050d1ee3abb/psdle.js#L222-L301)** `generateList()`
 
-Too many specifics. The gist is it combs through the entitlements and pulls out the information it needs to achieve parity with the download list. There's also a dedicated wiki page, [[Generating the List]].
+Too much to go in detail that isn't already written out in human-readable code.
+
+The gist is it combs through the entitlements (what the webstore considers your download list, among other things like PS+ redemptions) and pulls out the information it needs to achieve parity with the download list. 
+
+For more information see the dedicated [[Generating the List]] wiki page.
 
 **[Lines 302-310](https://github.com/RePod/psdle/blob/4fe6019d5c0e551ae31339a65b219050d1ee3abb/psdle.js#L302-L310)** `determineSystem()`
 
