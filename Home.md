@@ -1,6 +1,6 @@
 PSDLE is a JavaScript... something.    
 It does a lot of great things to enhance the download list.    
-For more information how to actually use it, visit **[the website.](//repod.github.io/psdle)**
+For more information on how to actually use it, visit **[the website.](//repod.github.io/psdle)**
 
 ---
 
