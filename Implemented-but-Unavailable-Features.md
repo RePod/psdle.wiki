@@ -10,7 +10,7 @@ To try these out, enter the provided `commands` in the browser console:
 - **Chrome:** `Ctrl + Shift + J`
 - ...
 
-Due to sandboxing, these cannot be used with the Userscript version.
+Due to sandboxing, these cannot be used with the Userscript version. These are possible with the Chrome extension by jumping through a few hoops to access the extension's console.
 
 ----
 
