@@ -16,8 +16,18 @@ Due to sandboxing, these cannot be used with the Userscript version.
 
  - Open the download window for a random item based on current view:
    - `repod.psdle.table_utils.random()`
- - Enhanced Catalog category precision:
-   - `repod.psdle.config.specific_categories = true`
-   - Categories like *Add-on* become *Level*, *Character*, *Music Track*, etc.
  - Grid view.
    - Unfortunately the only code for it is generating the actual cell, and thus won't do much alone.
+
+----
+
+Notable configuration values that aren't presented to the user:
+
+| Config variable | Description |
+| --- | :--- |
+| `specificCategories` | If `true`, categories like *Add-on* become *Level*, *Character*, *Music Track*, etc. |
+| `includeExpired` | If `true`, includes *expired content* on the list if available. |
+| `includeVideo` | If `true`, includes *video content* (TV, movies, etc) on the list if available. |
+| `check_tv` | If `true`, force attempt store's PSTV compatibility list regardless of support. |
+
+**Example:** `repod.psdle.config.specificCategories = true`
