@@ -15,7 +15,7 @@
 		"date": "Date"
 	},
 	"labels": {
-		"export_view": "Export View",
+		"exportView": "Export View",
 		"page": "Page"
 	},
 	"categories": {
@@ -46,26 +46,26 @@
 		"dlQueue": "Queue",
 		"dlList": "List",
 		"plus": "Toggle visibility of PS+ titles.",
-		"queue_all": "All",
-		"queue_to": "Download to $SYS$",
-		"no_target": "There is no available target console to send to.",
-		"export_column_name": "Column Name",
-		"export_property": "Property"
+		"queueAll": "All",
+		"queueTo": "Download to $SYS$",
+		"noTarget": "There is no available target console to send to.",
+		"exportColumnName": "Column Name",
+		"exportProperty": "Property"
 	},
 	"apis": [{
-		"internal_id": "api_entitle",
+		"internalID": "api_entitle",
 		"name": "Entitlements",
 		"desc": "Cannot be disabled. Accesses purchase information used to create the download list, determine PS+ status, and other things."
 	}, {
-		"internal_id": "api_game",
+		"internalID": "api_game",
 		"name": "Catalog",
 		"desc": "Accesses additional game information to determine proper console, fix broken images, and more."
 	}, {
-		"internal_id": "api_queue",
+		"internalID": "api_queue",
 		"name": "Download Queue",
 		"desc": "Allows adding and removing items from the download queue. Reads download queue information and the amount of activated consoles on the account."
 	}, {
-		"internal_id": "api_pstv",
+		"internalID": "api_pstv",
 		"name": "PS TV",
 		"desc": "Detect PS TV compatible titles. Only supported on \"en-us\" web store (not PSDLE language).",
 		"disabled": true
