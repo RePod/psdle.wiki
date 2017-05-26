@@ -1,14 +1,14 @@
-###Sorting
+### Sorting
 The displayed table can be sorted by name, date, or size either ascending or descending.
 
 Simply click the desired column's header to select it, and click it again to invert it.
 
-###Systems
+### Systems
 Systems will always be available to filter, and selectively hide or show each individual system.
 
 If Catalog is enabled (see below), it can potentially add new systems to the list.
 
-###Catalog
+### Catalog
 Enabling Catalog during startup will fetch additional information about each download list entry to determine their true system, categories, and other unique information.
 
 Notably, PS1 classics will be marked as PS1 games instead of PSP.    
@@ -17,7 +17,7 @@ PS2 classics for PS3 or PS4 will be marked as PS2 games instead of PS3 or PS4.
 Categories introduced by enabling Catalog allow filtering by predefined *categories* on the web store.    
 For instance between games, add-ons, themes, or avatars.
 
-###Searching
+### Searching
 The search box is the most powerful component to filter with as it can target several scopes (names, IDs, etc.) and apply [Regular Expressions](//wikipedia.org/wiki/Regular_expression) (regex) to them.
 Additional search scopes may be available when using Catalog.
 
