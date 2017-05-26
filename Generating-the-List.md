@@ -6,7 +6,7 @@ There will also be two major parts to this, the evolution and then the actual cu
 PSDLE's Evolution
 ----
 
-###The Old Days (original PSDLE)
+### The Old Days (original PSDLE)
 The first iteration of list generation used the store's list that had already been generated and shown to the user. This required PSDLE to run on the actual download list page where it would read each item's HTML, grab what it can, and then change to the next page. 
 
 **This was painfully slow and limited.** But it was good enough for PSDLE to be in a proof-of-concept stage.
@@ -15,14 +15,14 @@ Aside from being slow and limited, it was actually ***really*** slow. Go to the 
 
 As of April 18th 2016, this concept still works for the most part and you can try it on the original Download List page using [this version of PSDLE](https://raw.githubusercontent.com/RePod/psdle/f38865703ca4805bdd4e8ac73868e4ef15e51f5a/psdle.js).
 
-###Age of Discovery
+### Age of Discovery
 After watching the store's network requests while making sure PSDLE wasn't dying, I noticed a certain network request to a URL involving "Entitlements". Not knowing what for, I looked into the request and noticed it contained a paginated (N or 100 items each) list of an accounts... entitlements. Games, videos, subscriptions.
 
 The prominent thing that stood out was how much information it provided. A lot more than the original download list. By using this new information, PS+ support was swiftly added. The main advantage of this was it was no longer required to run PSDLE on the download list page and instead literally anywhere (even technically not on the store, but that never happened).
 
 Around this time, I also stumbled upon a part of the Chihiro API which provided actual information about the content ([ffdcaf...](https://github.com/RePod/psdle/commit/ffdcaf51004303c89b565d27832a900d35bf8b0e)) and incorporated it into PSDLE's content list for categories. This usage of the Chihiro API would eventually be referred to as Catalog by PSDLE.
 
-###Golden Time
+### Golden Time
 However, after now tapping into the Entitlements and Catalog there would almost be no progress left. Fortunately, that was not the case.
 
 I came to a realization that the store was always ready to go, and PSDLE was wasting resources by fetching the entitlements separately. Lo and behold, the store itself was keeping a copy of the entitlements around! After discovering this, generating the standard list took only a couple hundred milliseconds since there was now no waiting on URL requests. Going from potentially several minute long generation times to less than a second for the same thing changed the game, vastly improved accuracy, and paved the way for other time-consuming functions (like Catalog) to not be a chore on top of it.
