@@ -12,7 +12,7 @@ Translations are generously provided by users, but are only current up to their 
 
 When a line is removed from the English base, it is reflected on the rest of the translations. When a new line is added to the English base, the rest of the translations are not maintained. In these instances, the untranslated lines will appear as English.
 
-##Issue submission Template:
+## Issue submission Template:
 ```
 **Browser:** (Firefox 34/Chrome #/etc.)    
 **Method:** (Userscript/Bookmarklet/Direct/Extension)    
