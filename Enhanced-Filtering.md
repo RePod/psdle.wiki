@@ -26,11 +26,11 @@ Non-regex searching is as one would expect, so below are ways to utilize regex t
 Regex is used if the search box contains valid (enough) regex that starts with `/` and ends with `/` and possible modifiers. PSDLE supports the `/i` modifier and offers a custom `/d` modifier which inverts matches (examples below).
 
 - Return all entries that have `the` or `boat` (case-insensitive) anywhere in the title: *(Name scope)*
- - `/(the|boat)/i`
+  - `/(the|boat)/i`
 - Return entries that titles start with `The` (case-sensitive): *(Name scope)*
- - `/^The/` 
+  - `/^The/` 
 - Exclude entries that titles end with `end` (case-insensitive): *(Name scope)*
- - `/end$/id`
+  - `/end$/id`
 
 While those are simple name scope searches, the true power is available when searching by item or product IDs.
 
