@@ -1,3 +1,7 @@
+**[[Translation template here|Translating]]**
+
+---
+
 To assist in translations using English as a base, the English translation has been revised to use safer, flexible words as opposed to questionable, limited-use words. Some lines may have become shorter or longer than before.
 
 | **Old** | **New** |
