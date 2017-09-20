@@ -1,7 +1,7 @@
 ## Important notes
 1. This template may change without notice as features are added/removed and may not reflect the current PSDLE version. [(View update history)](//github.com/RePod/psdle/wiki/Translating/_history)
 2. Translations are applied on top of the default English translation. If the translation is missing any new fields they will default to English.
-3. **Important!** Something not translating well from English? Translate to what is comfortable for you and fellow language speakers.
+3. Something not translating well from English? Translate to what is comfortable for you and fellow speakers.
 
 ## Translation submission template:
 ````javascript
