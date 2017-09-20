@@ -1,9 +1,14 @@
+## Important notes
+1. This template may change without notice as features are added/removed and may not reflect the current PSDLE version. [(View update history)](//github.com/RePod/psdle/wiki/Translating/_history)
+2. Translations are applied on top of the default English translation. If the translation is missing any new fields they will default to English.
+3. **Important!** Something not translating well from English? Translate to what is comfortable for you and fellow language speakers.
+
 ## Translation submission template:
 ````javascript
 {
 	"local": "English",
 	"startup": {
-		"apis": "Select which APIs you would like to use, hover for more details.<br>Certain APIs may not be disabled.",
+		"apis": "Select which store features you would like to use, hover for more details.<br>Certain store features may not be disabled.",
 		"wait": "Please wait.",
 		"start": "Start"
 	},
@@ -39,7 +44,7 @@
 		"unknown": "Unknown"
 	},
 	"strings": {
-		"delimiter": "Enter delimiter:",
+		"delimiter": "Enter separator:",
 		"yes": "Yes",
 		"no": "No",
 		"search": "Search",
@@ -54,16 +59,16 @@
 	},
 	"apis": [{
 		"internalID": "api_entitle",
-		"name": "Entitlements",
-		"desc": "Cannot be disabled. Accesses purchase information used to create the download list, determine PS+ status, and other things."
+		"name": "Purchase History",
+		"desc": "Cannot be disabled. Uses your purchase history to create the download list and determine PlayStation Plus status."
 	}, {
 		"internalID": "api_game",
 		"name": "Catalog",
-		"desc": "Accesses additional game information to determine proper console, fix broken images, and more."
+		"desc": "Enable for additional game information, including categories. Increases time needed to create the download list."
 	}, {
 		"internalID": "api_queue",
 		"name": "Download Queue",
-		"desc": "Allows adding and removing items from the download queue. Reads download queue information and the amount of activated consoles on the account."
+		"desc": "Allows adding and removing items from the download queue. Reads download queue information and console activation status."
 	}, {
 		"internalID": "api_pstv",
 		"name": "PS TV",
@@ -72,9 +77,6 @@
 	}]
 }
 ````
-**Note:** This template may change without notice as features are added/removed and may not reflect the current PSDLE version. [(View update history)](//github.com/RePod/psdle/wiki/Translating/_history)
-
-**Tip:** Translations are applied on top of the default English translation. If the translation is missing any new fields they will default to English.
 
 ## Obtaining, translating, and testing the latest template:
 At the PSDLE startup screen click "*Inject Language*" at the bottom.
