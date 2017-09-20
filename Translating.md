@@ -1,4 +1,4 @@
-##Translation submission template:
+## Translation submission template:
 ````javascript
 {
 	"local": "English",
@@ -76,7 +76,7 @@
 
 **Tip:** Translations are applied on top of the default English translation. If the translation is missing any new fields they will default to English.
 
-##Obtaining, translating, and testing the latest template:
+## Obtaining, translating, and testing the latest template:
 At the PSDLE startup screen click "*Inject Language*" at the bottom.
 
 **To translate:** Copy and paste the result into something like [JSONLint](http://jsonlint.com/) to decompress.
