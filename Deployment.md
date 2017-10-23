@@ -13,11 +13,11 @@ When complete, it will open the Chrome webstore editing page and checkout all no
 
 ### [deploy.bat](//github.com/RePod/psdle/blob/master/deploy.bat)
  - Creates other versions based off the original version, *psdle.js*.
-   - JSMin for *psdle.min.js*
+   - Runs JSMin for *psdle.min.js*
    - Combines *psdle.js* and *psdle.user.txt* for Userscript
    - Runs *[chrome/7-Zip.bat](//github.com/RePod/psdle/blob/master/chrome/7-Zip.bat)* for Chrome extension
  - Opens Chrome webstore edit page in browser.
- - Runs *deploy-sync.bat*
+ - Runs *deploy-sync.bat*.
 
 ### [deploy-sync.bat](//github.com/RePod/psdle/blob/master/deploy-sync.bat)
  - Ensures **master** is up to date then copies non-Chrome PSDLE versions to **gh-pages** for live.
