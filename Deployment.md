@@ -1,16 +1,24 @@
-The single most useful thing to come to PSDLE that isn't actually PSDLE... Or the Chrome extension.
+The deploy script, when ran with *deploy.bat*, will generate all other versions (min, userscript, chrome) automatically using *psdle.js* with no additional involvement. It will also open the Chrome manifest and Userscript header to edit the version numbers.
 
-PSDLE offers several versions across two websites: the [main site](//repod.github.io/psdle/) and the [Chrome webstore](https://chrome.google.com/webstore/detail/psdle/jdjhhapoddhnimgdemnpbfagndcnmhii).
+When complete, it will open the Chrome webstore editing page and checkout all non-Chrome versions to the **gh-pages** branch.
 
-However, no matter what the starting point of all of them is this repository. While it is not difficult to get them elsewhere, it *is* time consuming. ***[UNTIL NOW! (and several following revisions)](//github.com/RePod/psdle/commit/b1566d8410432e0e91033b8a948181bdd69910ca)***
+---
 
-- ***deploy.bat***
- - The central hub, which calls all the specific parts of the process.
-- ***deploy-sync.bat***
- - Copies *psdle.js*, *psdle.user.js*, and *psdle.min.js* to the main site (*gh-pages* branch).
- - The true hero to come out of all of this.
-- ***chrome/7-zip.bat***
- - Zips up the chrome extension with the proper file structure and automatically includes the latest *psdle.min.js*.
- - Also utilizes the best compression the Chrome webstore allows to further reduce size.
+### Requirements
+ - In **PATH**
+   - Git
+   - JSMin
+ - 7-Zip (hardcoded location)
+ - Notepad++ (hardcoded location)
 
-Basically, this will haunt me if needing to deploy on something other than Windows. I'll write shell/bash alternatives then.
+### [deploy.bat](//github.com/RePod/psdle/blob/master/deploy.bat)
+ - Creates other versions based off the original version, *psdle.js*.
+   - JSMin for *psdle.min.js*
+   - Combines *psdle.js* and *psdle.user.txt* for Userscript
+   - Runs *[chrome/7-Zip.bat](//github.com/RePod/psdle/blob/master/chrome/7-Zip.bat)* for Chrome extension
+ - Opens Chrome webstore edit page in browser.
+ - Runs *deploy-sync.bat*
+
+### [deploy-sync.bat](//github.com/RePod/psdle/blob/master/deploy-sync.bat)
+ - Ensures **master** is up to date then copies non-Chrome PSDLE versions to **gh-pages** for live.
+ - Can be ran directly but will not regenerate the versions.
