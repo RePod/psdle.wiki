@@ -6,7 +6,7 @@
 [[Translating]]
 
 **Valkyrie (WIP)**    
-[[What is Valkyrie?|(Valkyrie) What is Valkyrie?]]
+[[What is Valkyrie?|(Valkyrie) What is Valkyrie?]]    
 [[Deployment|(Valkyrie) Deployment]]
 
 **Chihiro (Deprecated)**    
