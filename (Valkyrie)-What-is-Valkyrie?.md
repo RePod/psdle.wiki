@@ -1,4 +1,4 @@
-Valkyrie is, at the time of writing, the new and latest storefront, at least publicly facing online. Valkyie is used for making purchases, browsing the store, and interacting with the account among other things. The earliest reported instance reported PSDLE being inoperable as of late October/early November 2017. Valkyrie is written in Ember.js.
+Valkyrie is, at the time of writing, the new and latest storefront, at least publicly facing online. Valkyrie is used for making purchases, browsing the store, and interacting with the account among other things. The earliest reported instance reported PSDLE being inoperable as of late October/early November 2017. Valkyrie is written in Ember.js.
 
 Valkyrie replaces the previous Chihiro storefront, though parts of Chihiro are still used to communicate with the server such as fetching Entitlements or reading from or writing to the Download Queue. Mostly nothing has changed in terms of data management compared to Chihiro, more so data routing (i.e. pathing).
 
