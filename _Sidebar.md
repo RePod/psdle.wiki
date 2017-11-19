@@ -7,7 +7,7 @@
 
 **Valkyrie (WIP)**    
 
-**Chihiro (Outdated)**    
+**Chihiro (Deprecated)**    
 [[Debugging PSDLE|(Chihiro) Debugging PSDLE]]    
 [[Gathering Debug Information|(Chihiro) Gathering Debug Information]]     
 [[Generating the List|(Chihiro) Generating the List]]    
