@@ -6,6 +6,8 @@
 [[Translating]]
 
 **Valkyrie (WIP)**    
+[[What is Valkyrie?|(Valkyrie) What is Valkyrie?]]
+[[Deployment|(Valkyrie) Deployment]]
 
 **Chihiro (Deprecated)**    
 [[Debugging PSDLE|(Chihiro) Debugging PSDLE]]    
