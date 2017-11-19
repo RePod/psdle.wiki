@@ -8,8 +8,8 @@
 **Valkyrie (WIP)**    
 
 **Chihiro (Outdated)**    
-[[Debugging PSDLE]]    
-[[Gathering Debug Information]]     
+[[Debugging PSDLE|(Chihiro) Debugging PSDLE]]    
+[[Gathering Debug Information|(Chihiro) Gathering Debug Information]]     
 [[Generating the List]]    
 [[Enhanced Accuracy]]    
 [[Determining Platforms]]    
