@@ -1,11 +1,11 @@
 There are a few instances where PSDLE goes beyond the download list's original *accuracy* (not features) and may confuse users with discrepancies.
 
-##The generated list has (considerably) less items than the original download list.
+## The generated list has (considerably) less items than the original download list.
 When a PS+ subscription lapses, PS4 items expire but remain on the download list (at the time of writing).
 
 PSDLE ignores these simply due to being expired (otherwise they would be gone similar to non-PS4 PS+ offerings).
 
-##Everything has an icon!
+## Everything has an icon!
 Icon loading is done in three stages in increasing redundancy: per *item*, per *product*, and then the *API icon*.
 
 The first step, *item*, attempts to fetch the icon for that specific item. For instance, DLC packs. This would be the most accurate but not all of them exist, or exist at this step (from looking at the item).
