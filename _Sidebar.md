@@ -5,7 +5,9 @@
 [[Submit a Bug or Translation]]    
 [[Translating]]
 
-**Development Info and Notes**    
+**Valkyrie (WIP)**    
+
+**Chihiro (Outdated)**    
 [[Debugging PSDLE]]    
 [[Gathering Debug Information]]     
 [[Generating the List]]    
