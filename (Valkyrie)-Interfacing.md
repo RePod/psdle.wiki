@@ -1,8 +1,9 @@
-PSDLE utilizes Valkyrie proper to ensure high accuracy and less headaches for everyone involved. In doing so, the path to results is underwhelming when done the proper way!
+PSDLE utilizes Valkyrie proper to ensure high accuracy and less headaches for everyone involved. In doing so, the path to results is underwhelming compared to the old write ups!
 
  - [Entitlements](#entitlements--purchase-history)
  - [Download Queue](#download-queue)
  - [Catalog](#catalog)
+ - [Miscellaneous](#miscellaneous)
 
 ---
 
@@ -32,4 +33,4 @@ Difficult to gauge accuracy with the old Chihiro implemenation, but mostly the s
 
 PSDLE utilizes the provided *i18n* (internationalization) service to format file sizes and dates in the locale (no regards to PSDLE language), and in the future possibly more.
 
-*utils/const* is read for Kamaji-related values
+*utils/const* is read for Kamaji-related values, like platform IDs and translating numbers to something human-readable.
