@@ -11,13 +11,14 @@ Have you read the *[[Enhanced Filtering]]* page to fully utilize PSDLE's filteri
    - Anything that can *access the store* and execute JavaScript will most likely be able to run PSDLE.
    - Theoretically the consoles themselves too, if they could access the store from their respective browsers.
  - Scalable
-   - The Userscript (Greasemonkey/etc) and [Chrome extension](https://chrome.google.com/webstore/detail/psdle/jdjhhapoddhnimgdemnpbfagndcnmhii) use the exact same code.
+   - The Userscript (Greasemonkey/etc), [Chrome extension](https://chrome.google.com/webstore/detail/psdle/jdjhhapoddhnimgdemnpbfagndcnmhii), and Firefox Add-on use the same base code.
  - Web-oriented
    - Leveraging jQuery and the store's environment makes everything easy.
    - There's less of a security risk since PSDLE does not need login info or unfamiliar web browsers/programs.
 
 **Some Personal Coding Restrictions**
  - No data is stored, as cookies or local storage.
+   - This may change in the future as users are requesting for saving settings.
  - No external resource/URL fetching.
    - Only use resources provided by the store.
 
