@@ -19,6 +19,7 @@ Have you read the *[[Enhanced Filtering]]* page to fully utilize PSDLE's filteri
 **Some Personal Coding Restrictions**
  - No data is stored, as cookies or local storage.
    - This may change in the future as users are requesting for saving settings.
+     - If it does, it will definitely be done with local storage.
  - No external resource/URL fetching.
    - Only use resources provided by the store.
 
