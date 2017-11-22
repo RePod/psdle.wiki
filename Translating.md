@@ -11,9 +11,10 @@ The English template will always be up to date and should be used as the base fo
 3. Submit the JSON as either:
    - [An issue](https://github.com/RePod/psdle/issues/new). (easy)
    - [A pull request.](https://github.com/RePod/psdle/pulls) (highly preferred)
+     - The JSON should be saved to `_src/lang/all/XX.json` where `XX` is the language code. (`en-us` -> `en.json`)
 
 ### Tips
  - Translations are applied on top of the default English translation.
-   - If the translation is missing any new fields they will default to English.
+   - If the translation is missing any new lines they will default to English.
    - This may occur if the English translation is updated with new lines.
  - Something not translating well from English? Translate to what is comfortable for you and other speakers.
