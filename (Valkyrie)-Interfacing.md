@@ -11,9 +11,10 @@ PSDLE utilizes Valkyrie proper to ensure high accuracy and less headaches for ev
 
 "[[Generating the List|(Chihiro) Generating the List]]: Valkyrie Edition".
 
-PSDLE fetches an account's entitlements through the *Macross Brain* service.
-
+PSDLE fetches an account's entitlements through the *Macross Brain* service.    
 That's about it, nothing fancy.
+
+In earlier versions of Valkyrie, Macross Brain fetched Entitlements stored temporarily to be written to `localStorage` (for caching). If `localStorage` could not fit the contents (failed write), the expected content was blank when read back from `localStorage` thus no Entitlements would be available to the application. This has since been fixed, but temporary fixes at the time included manually increasing `localStorage`'s capacity or in PSDLE's case reading from the temporary store before the failed write (this is currently still done).
 
 ## Download Queue
 
