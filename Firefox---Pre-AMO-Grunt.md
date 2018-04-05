@@ -1,4 +1,7 @@
-```
+```Javascript
+exec: {
+    firefox_clean: 'call _src/chrome/ffclean.bat',
+},
 webext_builder: {
     firefox_sign: {
         targets: ['firefox-xpi'],
@@ -9,13 +12,16 @@ webext_builder: {
         }
     }
 }
-```
-`grunt.loadNpmTasks('grunt-webext-builder');`
-```
+grunt.loadNpmTasks('grunt-webext-builder');`
 grunt.registerTask('firefox', 'Create and sign Firefox extension.', function() {
     grunt.task.run([
         'webext_builder:firefox_sign',
         'exec:firefox_clean'
     ]);
 });
+```
+```Batch
+::psdle/_src/chrome/ffclean.bat
+del psdle-*-raw.xpi
+move /Y psdle-*.xpi psdle.xpi
 ```
