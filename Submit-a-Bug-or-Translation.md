@@ -1,4 +1,4 @@
-## To monitor current store/major bug/feature status, see [issue #43.](https://github.com/RePod/psdle/issues/43)
+**To monitor current store/major bug/feature status, see [issue #43.](https://github.com/RePod/psdle/issues/43)**
 
 For reporting bugs/problems, **[submit an issue.](https://github.com/RePod/psdle/issues)**
 
