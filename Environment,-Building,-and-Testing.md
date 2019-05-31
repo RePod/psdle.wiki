@@ -59,7 +59,7 @@ By default with no argument, `grunt` will run the same thing as `grunt default` 
 
 For general testing, changes are made to *_src/psdle.base.js* then `grunt compile` is ran to minify and bake in languages and CSS. However, this is wasteful when those files are irrelevant so `grunt includes` is recommended to skip minifying of languages and CSS.
 
-If you are modifying or testing languages or CSS in a very limited capcity though use `grunt minlang` or `grunt cssmin` respectively to update their minified versions for use in `grunt includes`. For constant changes of them and *_src/psdle.base.js* then just use `grunt compile`.
+If you are modifying or testing languages or CSS in a very limited capacity though use `grunt minlang` or `grunt cssmin` respectively to update their minified versions for use in `grunt includes`. For constant changes of them and *_src/psdle.base.js* then just use `grunt compile`.
 
 **Additional reading**    
 [[Translating]]    
