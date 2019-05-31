@@ -1,4 +1,4 @@
-Usually a PR with appropriate changes to *_src/psdle.base.js* is enough but just in case you want to go the mile or tinker easier then you'll want the environment I use.
+Usually a PR with appropriate changes to *_src/psdle.base.js* is enough but just in case you want to go the mile or tinker easier then you'll want the environment I use (or not, because it's horrible and slapped together like something else around here).
 
 It's not clean or efficient, but it does what it needs to.
 
@@ -61,11 +61,13 @@ For general testing, changes are made to *_src/psdle.base.js* then `grunt compil
 
 If you are modifying or testing languages or CSS in a very limited capcity though use `grunt minlang` or `grunt cssmin` respectively to update their minified versions for use in `grunt includes`. For constant changes of them and *_src/psdle.base.js* then just use `grunt compile`.
 
+**Additional reading**    
+[[Translating]]    
+[_src/README.md](//github.com/RePod/psdle/blob/master/_src/README.md)
+
 ## Testing
 
-After running `grunt compile` or `grunt includes` your changes will be finalized in *_src/psdle.includes.js*. This is what you should use for testing your changes. Accordingly, PSDLE's `version` property is `Testing` at this time.
+After running `grunt compile` or `grunt includes` your changes will be finalized in *_src/psdle.includes.js*. This is what you should use for testing your changes. PSDLE's `version` property is "Testing" for `grunt includes` or the current date for `grunt compile`.
 
+There's a few ways to test this in the browser, but the easiest accessible one is opening your browser's developer console (Firefox: Ctrl+Shift+K, Chrome: Ctrl+Shift+J) and submitting the contents of *_src/psdle.includes.js*.
 
-
-**Additional reading**    
-[_src/README.md](//github.com/RePod/psdle/blob/master/_src/README.md)
