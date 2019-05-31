@@ -1,11 +1,13 @@
 [[Home]]
 
+[[Developers|Environment,-Building,-and-Testing]]
+
 [[Enhanced Filtering]]    
 [[Common Problems and Solutions]]    
 [[Submit a Bug or Translation]]    
 [[Translating]]
 
-**Valkyrie (WIP)**    
+**Valkyrie**    
 [[What is Valkyrie?|(Valkyrie) What is Valkyrie?]]    
 [[Interfacing|(Valkyrie) Interfacing]]    
 [[Deployment|(Valkyrie) Deployment]]
