@@ -17,6 +17,8 @@ PS2 classics for PS3 or PS4 will be marked as PS2 games instead of PS3 or PS4.
 Categories introduced by enabling Catalog allow filtering by predefined *categories* on the web store.    
 For instance between games, add-ons, themes, or avatars.
 
+While the Catalog information may be accurate, not all items may have the same information provided such as pricing or genres. Not necessarily a limitation of Catalog, but the information is simply not there.
+
 ### Searching
 The search box is the most powerful component to filter with as it can target several scopes (names, IDs, etc.) and apply [Regular Expressions](//wikipedia.org/wiki/Regular_expression) (regex) to them.
 Additional search scopes may be available when using Catalog.
