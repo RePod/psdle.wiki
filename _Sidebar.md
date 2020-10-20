@@ -8,7 +8,7 @@
 [[Submit a Bug or Translation]]    
 [[Translating]]
 
-**Valkyrie** (Deprecated)    
+**Valkyrie (Deprecated)**    
 [[What is Valkyrie?|(Valkyrie) What is Valkyrie?]]    
 [[Interfacing|(Valkyrie) Interfacing]]    
 [[Deployment|(Valkyrie) Deployment]]
