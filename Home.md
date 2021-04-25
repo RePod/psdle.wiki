@@ -17,7 +17,7 @@ Have you read the *[[Enhanced Filtering]]* page to fully utilize PSDLE's filteri
    - There's less of a security risk since PSDLE does not need login info or unfamiliar web browsers/programs.
 
 **Some Personal Coding Restrictions**
- - No data is stored, as cookies or local storage.
+ - ~~No data is stored, as cookies or local storage.~~ PSDLE Gotham and Valkyrie now store some user configs and caches (optional) locally with Local Storage and IndexedDB, respectively.
    - This may change in the future as users are requesting for saving settings.
      - If it does, it will definitely be done with local storage.
  - No external resource/URL fetching.
