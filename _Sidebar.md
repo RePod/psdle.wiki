@@ -22,5 +22,4 @@
 [[Download Queue|(Chihiro) Download Queue]]    
 [[User Experience|(Chihiro) User Experience]]    
 [[Implemented/Unavailable Features|(Chihiro) Implemented but Unavailable Features]]    
-[[Deployment|(Chihiro) Deployment]]    
-[[Auditing Skeleton|(Chihiro) Auditing Skeleton]]
+[[Deployment|(Chihiro) Deployment]]
